@@ -1,0 +1,20 @@
+{
+	"node": "n8n-nodes-hotcalls-ai",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Communication"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://app.hotcalls.ai/api"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://app.hotcalls.ai/api"
+			}
+		]
+	}
+}
+
+

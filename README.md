@@ -36,6 +36,7 @@ This starter repository includes two example nodes to learn from:
   - List search functionality for dynamic dropdowns
   - Proper error handling and typing
   - Ideal for HTTP API-based integrations
+- **[hotcalls.ai Node](nodes/Hotcalls/)** - Demonstrates a simple HTTP integration with hotcalls.ai (list agents, create leads)
 
 > [!TIP]
 > The declarative/low-code style (used in GitHub Issues) is the recommended approach for building nodes that interact with HTTP APIs. It significantly reduces boilerplate code and handles requests automatically.

@@ -1,19 +1,22 @@
 {
-	"name": "n8n-nodes-<...>",
-	"version": "0.1.0",
-	"description": "",
+	"name": "n8n-nodes-hotcalls",
+	"version": "1.0.0",
+	"description": "Community node for hotcalls.ai (list agents & create leads via workspace API token)",
 	"license": "MIT",
-	"homepage": "",
+	"homepage": "https://github.com/malmachen/n8n-nodes-hotcalls",
 	"keywords": [
-		"n8n-community-node-package"
+		"n8n-nodes",
+		"n8n-community-node-package",
+		"hotcalls",
+		"hotcalls.ai"
 	],
 	"author": {
-		"name": "",
-		"email": ""
+		"name": "malmachen GmbH",
+		"email": "einfach@malmachen.com"
 	},
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/<...>/n8n-nodes-<...>.git"
+		"url": "https://github.com/malmachen/n8n-nodes-hotcalls.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -31,12 +34,10 @@
 		"n8nNodesApiVersion": 1,
 		"strict": true,
 		"credentials": [
-			"dist/credentials/GithubIssuesApi.credentials.js",
-			"dist/credentials/GithubIssuesOAuth2Api.credentials.js"
+			"dist/credentials/HotcallsApi.credentials.js"
 		],
 		"nodes": [
-			"dist/nodes/GithubIssues/GithubIssues.node.js",
-			"dist/nodes/Example/Example.node.js"
+			"dist/nodes/Hotcalls/Hotcalls.node.js"
 		]
 	},
 	"devDependencies": {
@@ -48,5 +49,8 @@
 	},
 	"peerDependencies": {
 		"n8n-workflow": "*"
+	},
+	"dependencies": {
+		"n8n-nodes-hotcalls": "file:n8n-nodes-hotcalls-1.0.0.tgz"
 	}
 }
