@@ -1,51 +1,50 @@
 {
 	"name": "n8n-nodes-hotcalls",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Community node for hotcalls.ai (list agents & create leads via workspace API token)",
 	"license": "MIT",
 	"homepage": "https://github.com/hotcalls/n8n-node",
 	"keywords": [
-	  "n8n-nodes",
-	  "n8n-community-node-package",
-	  "hotcalls",
-	  "hotcalls.ai"
+		"n8n-nodes",
+		"n8n-community-node-package",
+		"hotcalls",
+		"hotcalls.ai"
 	],
 	"author": {
-	  "name": "malmachen GmbH",
-	  "email": "einfach@malmachen.com"
+		"name": "malmachen GmbH",
+		"email": "einfach@malmachen.com"
 	},
 	"repository": {
-	  "type": "git",
-	  "url": "https://github.com/hotcalls/n8n-node.git"
+		"type": "git",
+		"url": "https://github.com/hotcalls/n8n-node.git"
 	},
 	"scripts": {
-	  "build": "n8n-node build",
-	  "lint": "n8n-node lint",
-	  "test": "n8n-node test"
+		"build": "n8n-node build",
+		"lint": "n8n-node lint",
+		"test": "n8n-node test"
 	},
 	"files": [
-	  "dist"
+		"dist"
 	],
 	"n8n": {
-	  "n8nNodesApiVersion": 1,
-	  "strict": true,
-	  "credentials": [
-		"dist/credentials/HotcallsApi.credentials.js"
-	  ],
-	  "nodes": [
-		"dist/nodes/Hotcalls/Hotcalls.node.js"
-	  ]
+		"n8nNodesApiVersion": 1,
+		"strict": true,
+		"credentials": [
+			"dist/credentials/HotcallsApi.credentials.js"
+		],
+		"nodes": [
+			"dist/nodes/Hotcalls/Hotcalls.node.js"
+		]
 	},
 	"devDependencies": {
-	  "@n8n/node-cli": "*",
-	  "eslint": "9.32.0",
-	  "prettier": "3.6.2",
-	  "release-it": "^19.0.4",
-	  "typescript": "5.9.2"
+		"@n8n/node-cli": "*",
+		"eslint": "9.32.0",
+		"prettier": "3.6.2",
+		"release-it": "^19.0.4",
+		"typescript": "5.9.2"
 	},
 	"peerDependencies": {
-	  "n8n-workflow": "*"
+		"n8n-workflow": "*"
 	},
 	"dependencies": {}
-  }
-  
+}
